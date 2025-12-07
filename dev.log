@@ -1,0 +1,19 @@
+
+> assessment@0.1.0 dev
+> ./node_modules/.bin/next dev
+
+ ⚠ Port 3000 is in use, trying 3001 instead.
+  ▲ Next.js 14.2.33
+  - Local:        http://localhost:3001
+
+ ✓ Starting...
+ ⚠ Disabling SWC Minifer will not be an option in the next major version. Please report any issues you may be experiencing to https://github.com/vercel/next.js/issues
+ ✓ Ready in 5.1s
+ ○ Compiling / ...
+ ✓ Compiled / in 4.6s (495 modules)
+ HEAD / 200 in 5232ms
+ ✓ Compiled in 443ms
+ ✓ Compiled in 530ms (241 modules)
+ ✓ Compiled in 486ms (227 modules)
+ ✓ Compiled in 366ms (227 modules)
+ ✓ Compiled in 525ms (227 modules)
